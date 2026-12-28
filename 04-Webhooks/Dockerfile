@@ -1,3 +1,3 @@
 FROM busybox
 
-CMD ["echo", "Hello from Webhook - Version 2"]
+CMD ["echo", "Hello from Webhook - Version 3"]
